@@ -230,7 +230,7 @@ auto amun::Parser::parse_expressions_directive() -> Shared<Expression>
     throw "Stop";
 }
 
-auto amun::Parser::pares_types_directive() -> Shared<amun::Type>
+auto amun::Parser::parse_types_directive() -> Shared<amun::Type>
 {
     auto hash_token = consume_kind(TokenKind::TOKEN_AT, "Expect `@` before directive name");
     auto posiiton = hash_token.position;

@@ -6,7 +6,7 @@
 auto amun::Parser::parse_type() -> Shared<amun::Type>
 {
     if (is_current_kind(TokenKind::TOKEN_AT)) {
-        return pares_types_directive();
+        return parse_types_directive();
     }
     return parse_type_with_prefix();
 }
